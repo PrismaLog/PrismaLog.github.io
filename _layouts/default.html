@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/img/app-icon-64.png' | relative_url }}" alt="" width="32" height="32">
+      <span>PrismaLog</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="{{ '/#features' | relative_url }}">Features</a>
+      <a href="{{ '/guide.html' | relative_url }}"{% if page.nav == "guide" %} aria-current="page"{% endif %}>Guide</a>
+      <a href="{{ '/privacy_policy.html' | relative_url }}"{% if page.nav == "privacy" %} aria-current="page"{% endif %}>Privacy</a>
+    </nav>
+    <a class="btn btn-primary btn-small header-cta" href="{{ site.app_store_url }}">Get the app</a>
+  </div>
+</header>
+
+<main id="main">
+{{ content }}
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="{{ '/img/app-icon-64.png' | relative_url }}" alt="" width="28" height="28">
+      <span>PrismaLog {{ site.app_version }} · for {{ site.macos_min }} or later</span>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="{{ '/guide.html' | relative_url }}">Guide</a>
+      <a href="{{ '/privacy_policy.html' | relative_url }}">Privacy policy</a>
+      <a href="mailto:{{ site.contact_email }}">Contact</a>
+      <a href="{{ '/StoryImpulse/' | relative_url }}">Story Impulse</a>
+    </nav>
+    <p class="footer-copy">© 2019–{{ site.time | date: "%Y" }} Thomas Kalippke</p>
+  </div>
+</footer>
+</body>
+</html>

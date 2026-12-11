@@ -1,21 +1,25 @@
-Story Impulse - An impulse for your next short story
-----------------------------------------------------
+---
+layout: storyimpulse
+title: Story Impulse – An impulse for your next short story
+heading: An impulse for your next short story
+eyebrow: Story Impulse
+lead: Get five terms and write a new short story with them.
+description: Story Impulse gives you five terms as a starting point for your next short story.
+favicon: /img/AppLogo-StoryImpulse.png
+image: /img/AppLogo-StoryImpulse.png
+nav: storyimpulse
+---
 
-- no registration
-- no abonnement
-- no collection of addresses or other personal data
-- no use of third-party providers in the app
-- no exchange of personal data
-- no exchange of data with third-party services
-- no cookies
+## The idea
 
-The Idea
---------
+Writing is easier with a starting point. Story Impulse gives you five terms. Your task: write a short story that uses all of them.
 
-Write!
+## Privacy
 
-Get the 5 terms and write a new short story with them.
+- No registration and no subscription
+- No collection of addresses or other personal data
+- No third-party services in the app
+- No exchange of data with third parties
+- No cookies
 
-- - -
-
-[Privacy Policy](privacy_policy.md)
+Details are in the [privacy policy](privacy_policy.html).

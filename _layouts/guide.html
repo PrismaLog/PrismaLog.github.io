@@ -1,0 +1,61 @@
+---
+layout: default
+---
+<div class="page-hero page-hero-compact">
+  <div class="container">
+    <p class="eyebrow">{{ page.eyebrow | default: "Guide" }}</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  </div>
+</div>
+
+<div class="container doc-layout">
+  <aside class="doc-sidebar">
+    <details class="toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page" id="toc"></nav>
+    </details>
+  </aside>
+  <article class="doc prose">
+{{ content }}
+  </article>
+</div>
+
+<script>
+  // Builds the "On this page" list from the h2 headings and marks the current section.
+  (function () {
+    var toc = document.getElementById("toc");
+    var heads = document.querySelectorAll(".doc h2[id]");
+    if (!toc || !heads.length) return;
+    var list = document.createElement("ol");
+    heads.forEach(function (h) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = "#" + h.id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    toc.appendChild(list);
+    var links = toc.querySelectorAll("a");
+    if (!("IntersectionObserver" in window)) return;
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (l) {
+          l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id);
+        });
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    heads.forEach(function (h) { observer.observe(h); });
+    // at the end of the page the last sections never reach the top: mark the last one
+    window.addEventListener("scroll", function () {
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) {
+        links.forEach(function (l, i) { l.classList.toggle("active", i === links.length - 1); });
+      }
+    }, { passive: true });
+    if (window.matchMedia("(max-width: 959px)").matches) {
+      toc.parentElement.removeAttribute("open");
+    }
+  })();
+</script>

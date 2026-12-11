@@ -1,3 +1,41 @@
-theme: jekyll-theme-cayman
-title: <img src="img/AppLogo.png" class="header-logo" /><br />PrismaLog
-description: 
+# Site settings for GitHub Pages (Jekyll)
+title: PrismaLog
+tagline: Simple time tracking for macOS
+description: >-
+  PrismaLog is a simple time tracking app for macOS. Organise your work into
+  projects, stories and tasks and record your time with one click – without
+  an account, subscription or tracking.
+url: https://prismalog.github.io
+baseurl: ""
+lang: en
+locale: en_US
+author: Thomas Kalippke
+logo: /img/app-icon.png
+image: /img/og-image.png
+twitter:
+  card: summary_large_image
+
+# PrismaLog facts used in several pages
+app_store_url: https://apps.apple.com/app/prismalog/id1486886229
+app_version: "1.7"
+macos_min: "macOS 13 Ventura"
+contact_email: prismatools@t-online.de
+
+plugins:
+  - jekyll-seo-tag
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - "*.sh"
