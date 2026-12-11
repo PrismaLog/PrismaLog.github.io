@@ -136,13 +136,13 @@ PrismaLog adds an icon to the macOS menu bar. While a log is running, today's ti
   <img src="/img/screens/menubar-popover.webp" alt="The menu bar window with the running task, today's and total time, the favorites list and the buttons Quit App and Show App" width="261" height="330" loading="lazy">
 </figure>
 
-Click the icon to open the menu bar window. It shows:
+Click the icon to open the menu bar window. It has three parts:
 
-- the running or selected task with its project and story;
-- its time for today and in total, updated every second;
-- the Start/Stop button;
-- your favorites – click one to select it, then start it;
-- the buttons **Show App** and **Quit App**.
+- **At the top: one task** with its project and story, its time for today and in total (updated every second) and the Start/Stop button. While a log is running, this is the running task. Otherwise it is the task you clicked in the favorites list, or the task selected in the main window.
+- **In the middle: your favorites.** This list contains **only the tasks you have marked as favorites**, not all tasks. Favorites of archived projects are not listed. Click a favorite to show it at the top, then click Start.
+- **At the bottom:** the buttons **Show App** and **Quit App**.
+
+<div class="callout tip"><p>To start a task from the menu bar, mark it as a favorite first: double-click the task and click the star. See <a href="#favorites">Favorites</a>.</p></div>
 
 ## Favorites {#favorites}
 
