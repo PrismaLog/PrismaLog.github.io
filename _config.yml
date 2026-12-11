@@ -35,6 +35,7 @@ defaults:
       path: ""
     values:
       layout: default
+      image: /img/og-image.png
 
 exclude:
   - README.md
