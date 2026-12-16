@@ -1,31 +1,96 @@
 ---
-title: PrismaLog – Simple time tracking for macOS
+title: PrismaLog – Time tracking for Mac, iPhone and iPad
 description: >-
-  PrismaLog records how long you work on each task. Organize your work into
-  projects, stories and tasks, start the timer with one click and export the
-  results as CSV or JSON. No account, no subscription, no tracking.
+  PrismaLog records how long you work on each task – on your Mac, iPhone and
+  iPad. Organize your work into projects, stories and tasks, start the timer
+  with one click and keep everything in sync through iCloud. No account, no
+  tracking.
 ---
 
 <section class="hero">
   <div class="container">
     <img class="hero-icon" src="/img/app-icon.png" alt="PrismaLog app icon" width="104" height="104">
     <h1>Time tracking for projects, stories and tasks</h1>
-    <p class="lead">PrismaLog is a small Mac app that records how long you work on each task. Organize your work in three levels, start the timer with one click and export the results whenever you need them.</p>
+    <p class="lead">PrismaLog records how long you work on each task – on your Mac, iPhone and iPad. Start a log on one device and stop it on another: iCloud keeps all your devices in sync.</p>
     <div class="hero-actions">
       <a class="appstore" href="{{ site.app_store_url }}"><img src="/img/Download-AppStore-135x40.svg" alt="Download on the App Store" width="144" height="48"></a>
       <a class="btn btn-ghost" href="/guide.html">Read the guide</a>
     </div>
-    <p class="hero-meta">Version {{ site.app_version }} · {{ site.macos_min }} or later · English and German</p>
+    <p class="hero-meta">One purchase for Mac, iPhone and iPad · Version {{ site.app_version }} · English and German</p>
 
-    <div class="hero-shot">
-      <figure class="shot">
-        <img src="/img/screens/main-window.webp" alt="The PrismaLog main window with time filters on the left, the project, story and task lists at the top and the log entries of the selected task below" width="2800" height="1280">
+    <div class="hero-devices" aria-label="PrismaLog on Mac, iPad and iPhone">
+      <figure class="shot-plain device-mac">
+        <img src="/img/screens/mac-main.webp" alt="PrismaLog on the Mac: time filters, projects, stories and tasks side by side, the logs of the selected task below" width="2400" height="1500">
+      </figure>
+      <figure class="device device-tablet device-hero-ipad">
+        <img src="/img/screens/ipad-columns.webp" alt="PrismaLog on the iPad in columns: projects, stories, tasks and logs" width="1800" height="1350">
+      </figure>
+      <figure class="device device-phone device-hero-iphone">
+        <img src="/img/screens/iphone-projects.webp" alt="PrismaLog on the iPhone: the list of projects with their status and total time" width="660" height="1434">
       </figure>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="platforms">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">One app, three devices</p>
+      <h2>Made for the Mac, iPhone and iPad</h2>
+      <p class="lead">Each version is designed for its device, and all of them work with the same projects and logs. Buy PrismaLog once and use it on all your devices.</p>
+    </div>
+    <div class="platforms">
+      <article class="platform">
+        <div class="platform-media platform-media-mac">
+          <img src="/img/screens/mac-time-filter.webp" alt="The Mac app with the time filter “last 7 days”" width="2400" height="1500" loading="lazy">
+        </div>
+        <h3>Mac</h3>
+        <p class="muted">{{ site.macos_min }} or later</p>
+        <ul>
+          <li>Projects, stories, tasks and logs side by side</li>
+          <li>Start and stop from the menu bar</li>
+          <li>Export and import as CSV and JSON</li>
+          <li>Optional MCP server for AI assistants such as Claude</li>
+        </ul>
+        <a class="btn btn-ghost btn-small" href="{{ site.app_store_mac }}">PrismaLog for Mac on the App Store</a>
+      </article>
+      <article class="platform">
+        <div class="platform-media platform-media-phone">
+          <figure class="device device-phone">
+            <img src="/img/screens/iphone-logs.webp" alt="The logs of a task on the iPhone, grouped by day, with the running log at the top" width="660" height="1434" loading="lazy">
+          </figure>
+        </div>
+        <h3>iPhone</h3>
+        <p class="muted">{{ site.ios_min }} or later</p>
+        <ul>
+          <li>Clear lists from projects down to logs</li>
+          <li>Start, edit and favorite tasks with a swipe</li>
+          <li>Live Activity on the Lock Screen and in the Dynamic Island</li>
+          <li>Widgets, Shortcuts and Siri</li>
+        </ul>
+        <a class="btn btn-ghost btn-small" href="{{ site.app_store_iphone }}">PrismaLog for iPhone on the App Store</a>
+      </article>
+      <article class="platform">
+        <div class="platform-media platform-media-tablet">
+          <figure class="device device-tablet">
+            <img src="/img/screens/ipad-time-filter.webp" alt="The time filters on the iPad with the logs of the last seven days" width="1800" height="1350" loading="lazy">
+          </figure>
+        </div>
+        <h3>iPad</h3>
+        <p class="muted">{{ site.ipados_min }} or later</p>
+        <ul>
+          <li>Columns like on the Mac, four of them on a 13-inch iPad</li>
+          <li>Keyboard shortcuts and pointer support</li>
+          <li>Live Activity, widgets, Shortcuts and Siri</li>
+          <li>iPhone layout in narrow windows (Split View)</li>
+        </ul>
+        <a class="btn btn-ghost btn-small" href="{{ site.app_store_ipad }}">PrismaLog for iPad on the App Store</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Why PrismaLog</p>
@@ -36,7 +101,12 @@ description: >-
       <div class="highlight">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span>
         <h3>One click to start</h3>
-        <p>Select a task and press Start, or pick a favorite from the menu bar.</p>
+        <p>Start a task in the app, from the Mac menu bar, a widget, the Lock Screen or with Siri.</p>
+      </div>
+      <div class="highlight">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4 4 0 0 1-1 9z"/><path d="M10 14l2-2 2 2M12 12v5"/></svg></span>
+        <h3>In sync on all devices</h3>
+        <p>Your data stays in your private iCloud. Only one log runs at a time – the latest start wins.</p>
       </div>
       <div class="highlight">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></span>
@@ -58,16 +128,11 @@ description: >-
         <h3>Open formats</h3>
         <p>Export your logs as CSV and your projects as JSON, and import both again.</p>
       </div>
-      <div class="highlight">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h8M8 3v2M6 5c0 4 3 7 6 8M10 5c-1 4-4 7-6 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></svg></span>
-        <h3>English and German</h3>
-        <p>The app follows the language settings of your Mac.</p>
-      </div>
     </div>
   </div>
 </section>
 
-<section class="section section-soft">
+<section class="section">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">How it works</p>
@@ -82,24 +147,24 @@ description: >-
       </li>
       <li>
         <span class="level">Story</span>
-        <span class="example">Landing page</span>
+        <span class="example">Development</span>
         <p>A part of the project, for example a feature or a use case.</p>
       </li>
       <li>
         <span class="level">Task</span>
-        <span class="example">Design hero section</span>
+        <span class="example">Frontend</span>
         <p>A concrete piece of work. This is what you start and stop.</p>
       </li>
       <li>
         <span class="level">Log</span>
-        <span class="example">9:00 – 11:30 AM</span>
+        <span class="example">8:30 AM – 12:00 PM</span>
         <p>One time entry with begin, end, duration and an optional comment.</p>
       </li>
     </ol>
   </div>
 </section>
 
-<section class="section" id="features">
+<section class="section section-soft" id="features">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Features</p>
@@ -108,6 +173,38 @@ description: >-
 
     <div class="feature-row">
       <div class="feature-text">
+        <p class="eyebrow">iPhone</p>
+        <h3>Stop the timer from the Lock Screen</h3>
+        <p>While a log is running, a Live Activity shows the task and its time on the Lock Screen and in the Dynamic Island. One tap on Stop ends the log – without unlocking your iPhone.</p>
+        <ul>
+          <li>Widgets for the Home Screen and the Lock Screen</li>
+          <li>Shortcuts and Siri: start a task, stop the log</li>
+          <li>A bar at the bottom of every screen shows the running log</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <figure class="device device-phone">
+          <img src="/img/screens/iphone-live-activity.webp" alt="The Live Activity of PrismaLog on the iPhone Lock Screen with the running task and a Stop button" width="660" height="1434" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-text">
+        <p class="eyebrow">iPad</p>
+        <h3>Columns like on the Mac</h3>
+        <p>On the iPad, projects, stories, tasks and logs sit side by side. Each column has its own buttons to add and edit entries. With a keyboard, the familiar shortcuts work: <kbd>⌘</kbd><kbd>N</kbd>, <kbd>⌘</kbd><kbd>D</kbd>, <kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd>, <kbd>⌘</kbd><kbd>↩</kbd> to start and <kbd>⌘</kbd><kbd>.</kbd> to stop.</p>
+      </div>
+      <div class="feature-media">
+        <figure class="device device-tablet">
+          <img src="/img/screens/ipad-plan-status.webp" alt="The iPad with the project Client Workshops selected, its stories, tasks and logs" width="1800" height="1350" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-text">
+        <p class="eyebrow">Mac</p>
         <h3>Start and stop from the menu bar</h3>
         <p>PrismaLog keeps running in the menu bar when you close its window. A click on the icon shows the running task and its time for today and in total.</p>
         <ul>
@@ -125,56 +222,50 @@ description: >-
 
     <div class="feature-row reverse">
       <div class="feature-text">
+        <p class="eyebrow">All devices</p>
         <h3>See what you did today, last week or this year</h3>
-        <p>The filter list on the left shows all logs of a period across all projects: today, yesterday, this week, last month, this quarter and more.</p>
+        <p>Time filters show all logs of a period across all projects, with the total time: today, yesterday, this week, last month, this quarter and more.</p>
       </div>
       <div class="feature-media">
-        <figure class="shot">
-          <img src="/img/screens/time-filter-detail.webp" alt="The main window with the filter “today” selected, showing today&rsquo;s three log entries" width="2000" height="1000" loading="lazy">
+        <figure class="device device-phone">
+          <img src="/img/screens/iphone-time-filter.webp" alt="The list of time filters on the iPhone, each with its period and total time" width="660" height="1434" loading="lazy">
         </figure>
       </div>
     </div>
 
     <div class="feature-row">
       <div class="feature-text">
-        <h3>Correct entries afterwards</h3>
-        <p>Forgot to press Stop? Double-click a log to change its begin, end or comment, or move it to another task. Tasks and stories can be moved the same way, with all their logs.</p>
+        <p class="eyebrow">Mac</p>
+        <h3>Ask an AI assistant about your time</h3>
+        <p>With the optional MCP server, an AI assistant such as Claude can read and record your times: “How many hours did I spend on the website this week?” or “Create a story with three tasks in project X.” The server runs only on your Mac, has no network port and can be limited to reading.</p>
+        <p><a href="/guide.html#mcp-server">Set up the MCP server</a></p>
       </div>
       <div class="feature-media">
-        <figure class="shot shot-dialog">
-          <img src="/img/screens/dialog-log.webp" alt="The dialog for editing a log entry with begin, end, comment, project, story and task" width="808" height="856" loading="lazy">
-        </figure>
-      </div>
-    </div>
-
-    <div class="feature-row reverse">
-      <div class="feature-text">
-        <h3>Find anything in seconds</h3>
-        <p>The search looks through the names and comments of all projects, stories, tasks and logs. Double-click a result to jump to it in the main window.</p>
-      </div>
-      <div class="feature-media">
-        <figure class="shot">
-          <img src="/img/screens/search.webp" alt="The search window with three results for the word “hero”" width="1435" height="840" loading="lazy">
-        </figure>
+        <div class="terminal" role="img" aria-label="Terminal command that connects Claude Code to PrismaLog">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <pre><code><span class="prompt">$</span> claude mcp add prismalog -- \
+  "/Applications/PrismaLog.app/Contents/MacOS/prismalog-mcp"</code></pre>
+          <p class="terminal-note">Copied for you by PrismaLog › MCP Server › Copy Command for Claude Code</p>
+        </div>
       </div>
     </div>
 
     <div class="mini-grid">
       <div>
         <h3>Favorites</h3>
-        <p>Mark the tasks you use most and start them from the menu bar.</p>
+        <p>Mark the tasks you use most and start them from the menu bar, a widget or the favorites list.</p>
       </div>
       <div>
-        <h3>Add logs manually</h3>
-        <p>Record time you worked away from your Mac with <kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd>.</p>
+        <h3>Add logs afterwards</h3>
+        <p>Record time you worked away from your devices, pre-filled with the last full hour.</p>
       </div>
       <div>
         <h3>Reminder for long logs</h3>
         <p>After four hours a notification asks whether you forgot to stop the timer.</p>
       </div>
       <div>
-        <h3>Duplicate</h3>
-        <p>Copy a project or story with all its tasks, without the logs, with <kbd>⌘</kbd><kbd>D</kbd>.</p>
+        <h3>Search</h3>
+        <p>Find projects, stories, tasks and logs by their names and comments.</p>
       </div>
       <div>
         <h3>Archive projects</h3>
@@ -182,19 +273,19 @@ description: >-
       </div>
       <div>
         <h3>Import and export</h3>
-        <p>CSV for spreadsheets, JSON for backups and for moving projects between Macs.</p>
+        <p>CSV for spreadsheets, JSON for backups – on the Mac and in the settings on iPhone and iPad.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section section-soft">
+<section class="section">
   <div class="container">
     <div class="privacy-band">
       <div>
         <p class="eyebrow" style="color:#fff;opacity:.8">Privacy</p>
         <h2>Your time belongs to you</h2>
-        <p>PrismaLog works without registration and without a server of its own. Your data is stored on your Mac and, if you use iCloud, in your private iCloud database. Read the <a href="/privacy_policy.html">privacy policy</a> for details.</p>
+        <p>PrismaLog works without registration and without a server of its own. Your data is stored on your devices and in your private iCloud database. Read the <a href="/privacy_policy.html">privacy policy</a> for details.</p>
       </div>
       <ul class="check-list">
         <li>No registration and no subscription</li>
@@ -206,14 +297,28 @@ description: >-
   </div>
 </section>
 
-<section class="section cta">
-  <div class="container narrow">
+<section class="section section-soft cta">
+  <div class="container">
     <img class="cta-icon" src="/img/app-icon.png" alt="" width="72" height="72" loading="lazy">
     <h2>Start tracking your time</h2>
-    <p class="lead" style="margin-inline:auto">Download PrismaLog from the Mac App Store and create your first project in under a minute.</p>
-    <div class="hero-actions">
-      <a class="appstore" href="{{ site.app_store_url }}"><img src="/img/Download-AppStore-135x40.svg" alt="Download on the App Store" width="144" height="48"></a>
-      <a class="btn btn-ghost" href="/guide.html#getting-started">Getting started</a>
+    <p class="lead" style="margin-inline:auto">One purchase for all your devices. Download PrismaLog on the App Store and create your first project in under a minute.</p>
+    <div class="store-links">
+      <a class="store-link" href="{{ site.app_store_mac }}">
+        <span class="store-device">Mac</span>
+        <span class="store-req">{{ site.macos_min }} or later</span>
+        <span class="store-go">View on the App Store →</span>
+      </a>
+      <a class="store-link" href="{{ site.app_store_iphone }}">
+        <span class="store-device">iPhone</span>
+        <span class="store-req">{{ site.ios_min }} or later</span>
+        <span class="store-go">View on the App Store →</span>
+      </a>
+      <a class="store-link" href="{{ site.app_store_ipad }}">
+        <span class="store-device">iPad</span>
+        <span class="store-req">{{ site.ipados_min }} or later</span>
+        <span class="store-go">View on the App Store →</span>
+      </a>
     </div>
+    <p class="hero-meta"><a href="/guide.html#getting-started">Getting started</a></p>
   </div>
 </section>

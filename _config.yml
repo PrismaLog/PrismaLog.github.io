@@ -1,10 +1,10 @@
 # Site settings for GitHub Pages (Jekyll)
 title: PrismaLog
-tagline: Simple time tracking for macOS
+tagline: Simple time tracking for Mac, iPhone and iPad
 description: >-
-  PrismaLog is a simple time tracking app for macOS. Organise your work into
-  projects, stories and tasks and record your time with one click – without
-  an account, subscription or tracking.
+  PrismaLog is a simple time tracker for Mac, iPhone and iPad. Organize your
+  work into projects, stories and tasks, record your time with one click and
+  keep everything in sync through iCloud – without an account or tracking.
 url: https://prismalog.github.io
 baseurl: ""
 lang: en
@@ -16,9 +16,15 @@ twitter:
   card: summary_large_image
 
 # PrismaLog facts used in several pages
+# One App Store entry for all devices (Universal Purchase)
 app_store_url: https://apps.apple.com/app/prismalog/id1486886229
-app_version: "1.7"
+app_store_mac: https://apps.apple.com/app/prismalog/id1486886229?platform=mac
+app_store_iphone: https://apps.apple.com/app/prismalog/id1486886229?platform=iphone
+app_store_ipad: https://apps.apple.com/app/prismalog/id1486886229?platform=ipad
+app_version: "1.9"
 macos_min: "macOS 13 Ventura"
+ios_min: "iOS 17"
+ipados_min: "iPadOS 17"
 contact_email: prismatools@t-online.de
 
 plugins:

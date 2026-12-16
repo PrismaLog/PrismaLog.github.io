@@ -184,8 +184,93 @@ pre code { padding: 0; background: none; font-size: 0.85rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
 .hero-actions .appstore img { height: 48px; width: auto; }
 .hero-meta { margin: 18px 0 0; font-size: 0.9rem; color: var(--muted); }
-.hero-shot { margin: 56px auto 0; max-width: 1040px; }
-.hero-shot .shot { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+/* Mac, iPad and iPhone together */
+.hero { padding-bottom: 72px; }
+.hero-devices { position: relative; max-width: 1040px; margin: 56px auto 0; padding: 0 6% 7%; }
+.hero-devices .device-mac img { width: 100%; }
+.device-hero-ipad { position: absolute; left: 0; bottom: 0; width: 34%; }
+.device-hero-iphone { position: absolute; right: 0; bottom: 0; width: 15%; }
+@media (max-width: 640px) {
+  .hero-devices { padding: 0 0 18%; }
+  .device-hero-ipad { width: 46%; }
+  .device-hero-iphone { width: 22%; }
+}
+
+/* Device frames for iPhone and iPad screenshots */
+.device {
+  margin: 0; background: #1d1d1f; overflow: hidden;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 8%), var(--shadow);
+}
+.device img { width: 100%; }
+.device-phone { padding: 3.2%; border-radius: 13% / 6%; }
+.device-phone img { border-radius: 11% / 5%; }
+.device-tablet { padding: 2.2%; border-radius: 5% / 6.5%; }
+.device-tablet img { border-radius: 3% / 4%; }
+.feature-media .device-phone { width: 100%; max-width: 280px; }
+.feature-media .device-tablet { width: 100%; max-width: 560px; }
+
+/* Platform cards */
+.platforms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.platform {
+  display: flex; flex-direction: column;
+  padding: 24px; background: var(--card);
+  border: 1px solid var(--border); border-radius: var(--radius);
+}
+.platform h3 { margin: 18px 0 2px; font-size: 1.35rem; }
+.platform .muted { margin: 0 0 12px; font-size: 0.9rem; }
+.platform ul { margin: 0 0 20px; padding-left: 1.2em; color: var(--muted); font-size: 0.95rem; }
+.platform li { margin-bottom: 4px; }
+.platform .btn { margin-top: auto; align-self: flex-start; }
+.platform-media {
+  display: flex; align-items: flex-end; justify-content: center;
+  height: 260px; padding: 20px 12px 0; overflow: hidden;
+  background: var(--bg-soft); border-radius: var(--radius-small);
+}
+.platform-media-mac { align-items: center; padding: 12px; }
+.platform-media-mac img { filter: drop-shadow(0 6px 16px rgb(16 24 40 / 18%)); }
+.platform-media-phone .device { width: 46%; margin-bottom: -40%; }
+.platform-media-tablet { align-items: center; padding: 12px; }
+.platform-media-tablet .device { width: 100%; }
+@media (max-width: 960px) {
+  .platforms { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; }
+  .platform-media { height: 210px; }
+}
+
+/* App Store links per device */
+.store-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 760px; margin: 28px auto 0; }
+.store-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 18px;
+  text-align: left; color: var(--text);
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  transition: border-color .15s, transform .15s;
+}
+.store-link:hover { text-decoration: none; border-color: var(--brand); transform: translateY(-2px); }
+.store-device { font-weight: 700; font-size: 1.15rem; }
+.store-req { font-size: 0.88rem; color: var(--muted); }
+.store-go { margin-top: 10px; font-weight: 600; font-size: 0.92rem; color: var(--brand); }
+@media (max-width: 640px) { .store-links { grid-template-columns: 1fr; } }
+
+/* Terminal card */
+.terminal { width: 100%; max-width: 520px; background: #15191e; color: #e6edf3; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.terminal-bar { display: flex; gap: 7px; padding: 12px 14px; background: #20262d; }
+.terminal-bar span { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
+.terminal-bar span:nth-child(2) { background: #febc2e; }
+.terminal-bar span:nth-child(3) { background: #28c840; }
+.terminal pre { margin: 0; padding: 18px; background: none; white-space: pre-wrap; word-break: break-all; }
+.terminal code { color: inherit; font-size: 0.85rem; }
+.terminal .prompt { color: #4db3e8; }
+.terminal-note { margin: 0; padding: 0 18px 16px; font-size: 0.8rem; color: #9aa5b1; }
+
+/* Platform tag in the guide */
+.tag {
+  display: inline-block; padding: 1px 8px; margin-right: 4px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--brand); background: var(--brand-tint); border-radius: 999px; vertical-align: 0.15em;
+}
+.phone-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; margin: 1.6em 0; }
+.phone-row .device-phone { max-width: 220px; margin-inline: auto; }
+.phone-row figcaption { margin-top: 8px; }
+.prose .device-tablet { max-width: 640px; margin: 1.6em auto; }
 
 /* Window-like frame around screenshots */
 .shot {
